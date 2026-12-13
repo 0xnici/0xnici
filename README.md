@@ -1,8 +1,8 @@
 # 0xnici
 
-Security Researcher & Bug Bounty Hunter · Web3 Security · Indonesia
+Security Researcher · Web3 Security · Indonesia
 
-I test web applications, APIs, and Web3 systems on public bug bounty programs. Evidence first, honest severity, no noise.
+I test web applications, APIs, and Web3 systems. Evidence first, honest severity, no noise.
 
 ## Focus
 
