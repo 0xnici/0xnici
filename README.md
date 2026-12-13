@@ -1,22 +1,29 @@
 # 0xnici
 
-Bug bounty hunter. I hunt vulnerabilities in web applications and APIs on public bug bounty programs.
+Security researcher and bug bounty hunter from Indonesia. I spend my days breaking web apps, APIs, and Web3 systems before someone with worse intentions does.
 
-## Focus
+I learned this field from zero, no degree and no mentor, so I share what I build. Tools, methods, and hard lessons go public for free. Criticise the report and its proof, not the learner.
 
-- Broken access control — IDOR / BOLA, privilege escalation
-- Authentication & session flaws
-- Server-side attacks — SSRF, injection, request smuggling
-- Business logic flaws
+## What I hunt
 
-## Approach
+- Broken access control, IDOR and BOLA, privilege escalation
+- Authentication and session flaws
+- Server side attacks, SSRF, injection, request smuggling
+- Business logic flaws with real impact
+- Web3 wallet and bridge security
 
-Evidence first. Every finding is reproduced, validated, and reported with clear steps and honest severity — no speculation, no noise.
+## How I work
+
+Evidence first. A finding is not a finding until it reproduces with control tests, raw requests, and honest severity. No speculation, no noise, no inflated claims.
+
+## Open work
+
+- [Lean Agent](https://github.com/0xnici/lean-agent), a free starter kit for agent architecture. Lean core, prefix routing, anti-sycophancy, token discipline.
+- [BountyScout](https://github.com/0xnici/bountyscout), a bug bounty program scout built in public.
 
 ## Find me
 
-- Bugcrowd: [bugcrowd.com/h/0xnici](https://bugcrowd.com/h/0xnici)
-- Immunefi: nici
-- Inspectiv: 0xnici
 - X: [@0xnici](https://x.com/0xnici)
+- Bugcrowd: [bugcrowd.com/h/0xnici](https://bugcrowd.com/h/0xnici)
+- YesWeHack: 0xnici
 - Email: 0xnici.business@gmail.com
