@@ -1,15 +1,8 @@
 # 0xnici
 
-Security Researcher · Web3 Security · Indonesia
+Indonesia
 
-I test web applications, APIs, and Web3 systems. Evidence first, honest severity, no noise.
-
-## Focus
-
-- Broken access control and privilege escalation
-- Authentication and session flaws
-- SSRF, injection, and business logic flaws
-- Wallet and bridge security
+Building tools and open work, carefully and in public.
 
 ## Open work
 
